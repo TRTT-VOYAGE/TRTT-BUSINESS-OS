@@ -1,18 +1,24 @@
-# TRTT-BUSINESS-OS
-TRTT-BUSINESS-OS
-├── 01-erp-core - wp-erp-টা এইখানে!
-├── 02-pdf-invoice - erp-pdf-invoice-টা এইখানে!
-├── 03-seeder - seeder-টা এইখানে!
-└── 04-cleaner - erp-cleaner-টা এইখানে!
+# TRTT Business OS
 
-https://github.com/TRTT-VOYAGE/wp-erp
-https://github.com/TRTT-VOYAGE/erp-pdf-invoice
-https://github.com/TRTT-VOYAGE/seeder
-https://github.com/TRTT-VOYAGE/erp-cleaner
-https://github.com/TRTT-VOYAGE/erp-api
-https://github.com/TRTT-VOYAGE/employee-switching
+## Repository map
 
-https://github.com/TRTT-VOYAGE/erp-utils
+```text
+TRTT-BUSINESS-OS/
+├── 01-erp-core   — wp-erp
+├── 02-pdf-invoice — erp-pdf-invoice
+├── 03-seeder     — seeder
+└── 04-cleaner    — erp-cleaner
+```
+
+## Related repositories
+
+- [wp-erp](https://github.com/TRTT-VOYAGE/wp-erp)
+- [erp-pdf-invoice](https://github.com/TRTT-VOYAGE/erp-pdf-invoice)
+- [seeder](https://github.com/TRTT-VOYAGE/seeder)
+- [erp-cleaner](https://github.com/TRTT-VOYAGE/erp-cleaner)
+- [erp-api](https://github.com/TRTT-VOYAGE/erp-api)
+- [employee-switching](https://github.com/TRTT-VOYAGE/employee-switching)
+- [erp-utils](https://github.com/TRTT-VOYAGE/erp-utils)
 
 ---
 
