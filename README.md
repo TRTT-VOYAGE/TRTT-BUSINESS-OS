@@ -16,20 +16,23 @@ Supports repository research, planning, documentation, implementation assistance
 
 </div>
 
-TRTT-BUSINESS-OS
-├── 01-erp-core - wp-erp-টা এইখানে!
-├── 02-pdf-invoice - erp-pdf-invoice-টা এইখানে!
-├── 03-seeder - seeder-টা এইখানে!
-└── 04-cleaner - erp-cleaner-টা এইখানে!
+## Repository layout (verified)
 
-https://github.com/TRTT-VOYAGE/wp-erp
-https://github.com/TRTT-VOYAGE/erp-pdf-invoice
-https://github.com/TRTT-VOYAGE/seeder
-https://github.com/TRTT-VOYAGE/erp-cleaner
-https://github.com/TRTT-VOYAGE/erp-api
-https://github.com/TRTT-VOYAGE/employee-switching
+The current repository root contains `README.md` and `.github/TRTT-SPIDER-WEB-NODE.yml`. The component repositories below are linked projects; they are **not** checked-in subdirectories of this repository.
 
-https://github.com/TRTT-VOYAGE/erp-utils
+## Linked business components
+
+| Role described by this workspace | Canonical repository |
+|---|---|
+| ERP core | [wp-erp](https://github.com/TRTT-VOYAGE/wp-erp) |
+| PDF invoicing | [erp-pdf-invoice](https://github.com/TRTT-VOYAGE/erp-pdf-invoice) |
+| Seeder | [seeder](https://github.com/TRTT-VOYAGE/seeder) |
+| Cleaner | [erp-cleaner](https://github.com/TRTT-VOYAGE/erp-cleaner) |
+| ERP API | [erp-api](https://github.com/TRTT-VOYAGE/erp-api) |
+| Employee switching | [employee-switching](https://github.com/TRTT-VOYAGE/employee-switching) |
+| ERP utilities | [erp-utils](https://github.com/TRTT-VOYAGE/erp-utils) |
+
+These are portfolio links only. Their runtime, package, data, API, deployment and release dependencies have not been established by this README.
 
 ---
 
@@ -66,3 +69,10 @@ This repository is listed in the [TRTT Voyage public Spider Web directory](https
 - **Canonical public registry:** [public-spider-web-graph.json](https://github.com/TRTT-VOYAGE/TheRules/blob/main/registry/public-spider-web-graph.json).
 
 This directory link does not assert a runtime, API, package, shared-data, deployment, or automated workflow integration. Implementation, external validation, production readiness, indexing, and search ranking are not established by this listing. This repository retains its own source history, purpose, licence, and technical boundaries.
+
+
+---
+
+## DIAMOND KING ENGINE Mother Record
+
+See the [canonical Engine Mother Record](docs/DIAMOND-KING-ENGINE-MOTHER-RECORD.md) for verified repository structure, linked-component boundaries, the Spider Web manifest lifecycle, dependency evidence and outstanding audit gaps.
