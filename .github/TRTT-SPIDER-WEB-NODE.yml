@@ -1,0 +1,24 @@
+schema_version: "1.0.0"
+node_id: "TRTT-VOYAGE/TRTT-BUSINESS-OS"
+owner: "TRTT-VOYAGE"
+human_owner: "ABU TAHER"
+visibility: "public"
+spider_web:
+  role: "repository-spoke"
+  control_plane: "https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY"
+  fleet_registry_pr: 603
+  discovery_status: "REPOSITORY_SEARCH_VERIFIED"
+  node_manifest_status: "MERGED_METADATA_ONLY"
+  technical_edge_status: "NOT_RUNTIME_TESTED"
+repository_purpose: "Business operating-system workspace organizing ERP core, PDF invoicing, seeder, and cleaner modules as described in its README."
+operating_contract:
+  append_only: true
+  deletion_zero: true
+  owner_review_required: true
+  no_credential_exchange: true
+  no_runtime_activation: true
+  preserve_repository_ownership_and_release_process: true
+validation:
+  metadata_source: "repository README reviewed for this change"
+  workflow_status: "NOT_RETURNED_FOR_MOTHER_PR_AUDIT"
+  integration_status: "METADATA_MERGED_RUNTIME_NOT_TESTED"
