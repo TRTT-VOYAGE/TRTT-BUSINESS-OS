@@ -1,3 +1,24 @@
+# TRTT Business OS
+
+## Repository map
+
+```text
+TRTT-BUSINESS-OS/
+├── 01-erp-core   — wp-erp
+├── 02-pdf-invoice — erp-pdf-invoice
+├── 03-seeder     — seeder
+└── 04-cleaner    — erp-cleaner
+```
+
+## Related repositories
+
+- [wp-erp](https://github.com/TRTT-VOYAGE/wp-erp)
+- [erp-pdf-invoice](https://github.com/TRTT-VOYAGE/erp-pdf-invoice)
+- [seeder](https://github.com/TRTT-VOYAGE/seeder)
+- [erp-cleaner](https://github.com/TRTT-VOYAGE/erp-cleaner)
+- [erp-api](https://github.com/TRTT-VOYAGE/erp-api)
+- [employee-switching](https://github.com/TRTT-VOYAGE/employee-switching)
+- [erp-utils](https://github.com/TRTT-VOYAGE/erp-utils)
 # TRTT-BUSINESS-OS
 
 ## 👑 DIAMOND KING ASSISTANT — AI COLLABORATOR
